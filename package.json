@@ -1,0 +1,23 @@
+{
+  "name": "web3guard-telegram-bot",
+  "version": "1.0.0",
+  "description": "Zero-dependency Telegram bot starter for multi-chain token honeypot (Base, BSC, Arbitrum, Solana Token-2022), 6-chain wallet risk, and Web3 phishing URL checks powered by Web3Guard Pro.",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.mjs",
+    "test": "node --test bot.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "telegram-bot",
+    "web3-security",
+    "honeypot-checker",
+    "solana-token-2022",
+    "base-chain",
+    "phishing-detector",
+    "trading-bot"
+  ],
+  "license": "MIT"
+}
